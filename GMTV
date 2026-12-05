@@ -666,19 +666,19 @@ https://a128aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
 #EXTVLCOPT:http-origin=https://tviplayer.iol.pt
 #EXTVLCOPT:http-referrer=https://tviplayer.iol.pt
-https://github.com/LITUATUI/M3UPT/raw/main/M3U/Vmais_TVI.m3u8
+https://raw.githubusercontent.com/dannyreis/M3UPT/raw/main/M3U/Vmais_TVI.m3u8
  
 #EXTINF:-1 tvg-id="TVIReality.pt" tvg-logo="https://iili.io/JmoB2CN.png" ch-number="355" group-title="PORTUGUESE SERIES",TVI Reality
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
 #EXTVLCOPT:http-origin=https://tviplayer.iol.pt
 #EXTVLCOPT:http-referrer=https://tviplayer.iol.pt
-https://github.com/LITUATUI/M3UPT/raw/main/M3U/TVI_Reality.m3u8
+https://raw.githubusercontent.com/dannyreis/M3UPT/raw/main/M3U/TVI_Reality.m3u8
 
 #EXTINF:-1 tvg-id="TVIF.pt" tvg-logo="https://iili.io/qtz5xNs.png" ch-number="356" group-title="PORTUGUESE SERIES",TVI Ficção
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"
 #EXTVLCOPT:http-origin=https://tviplayer.iol.pt
 #EXTVLCOPT:http-referrer=https://tviplayer.iol.pt
-https://github.com/LITUATUI/M3UPT/raw/main/M3U/TVI_Ficcao.m3u8
+https://raw.githubusercontent.com/dannyreis/M3UPT/raw/main/M3U/TVI_Ficcao.m3u8
  
 #EXTINF:-1 tvg-id="MentariTV.id" tvg-logo="https://iili.io/JmoB4cX.png" ch-number="401" group-title="KIDS",Mentari TV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -1274,129 +1274,6 @@ https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/index.m3u8
  
 #EXTINF:-1 tvg-id="Africa24.fr" tvg-logo="https://iili.io/JmKwkle.png" ch-number="741" group-title="AFRICAN NEWS",Africa 24
 https://edge12.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
-
-#EXTINF:-1 tvg-id="ChampionsTV1.id" tvg-logo="https://iili.io/2lP4Kq7.png" ch-number="801" group-title="NATIONAL SPORTS",Champions TV 1
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/17938/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsTV2.id" tvg-logo="https://iili.io/2lP43sS.png" ch-number="802" group-title="NATIONAL SPORTS",Champions TV 2
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/17939/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsTV3.id" tvg-logo="https://iili.io/2lP42X2.png" ch-number="803" group-title="NATIONAL SPORTS",Champions TV 3
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/19404/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsTV5.id" tvg-logo="https://iili.io/2lP4dzl.png" ch-number="804" group-title="NATIONAL SPORTS",Champions TV 5
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/9182/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsTV6.id" tvg-logo="https://iili.io/2lP4f19.png" ch-number="805" group-title="NATIONAL SPORTS",Champions TV 6
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/9183/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsGolf1.id" tvg-logo="https://iili.io/2iAIK8l.png" ch-number="806" group-title="NATIONAL SPORTS",Champions Golf 1
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/18189/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsGolf2.id" tvg-logo="https://iili.io/2iAIFa4.png" ch-number="807" group-title="NATIONAL SPORTS",Champions Golf 2
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/18190/index.mpd
-
-#EXTINF:-1 tvg-id="ChampionsFight.id" tvg-logo="https://iili.io/fyW3AyG.png" ch-number="808" group-title="NATIONAL SPORTS",Champions Fight
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/20216/index.mpd
- 
-#EXTINF:-1 tvg-id="SPOTV.id" ch-number="809" tvg-logo="https://iili.io/JjzVsK7.png" group-title="NATIONAL SPORTS",SPOTV Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://d3j13axdkrh9nh.cloudfront.net/spotv/index.m3u8
- 
-#EXTINF:-1 tvg-id="SPOTV2.id" tvg-logo="https://iili.io/JjzVPPS.png" ch-number="810" group-title="NATIONAL SPORTS",SPOTV2 Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://d3j13axdkrh9nh.cloudfront.net/spotv2/index.m3u8
- 
-#EXTINF:-1 tvg-id="beINSports1.id" tvg-logo="https://iili.io/JhkLZXa.png" ch-number="811" group-title="NATIONAL SPORTS",beIN Sports 1 Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://d3j13axdkrh9nh.cloudfront.net/bein1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.id" tvg-logo="https://iili.io/JhkQ9dN.png" ch-number="812" group-title="NATIONAL SPORTS",beIN Sports 2 Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://d3j13axdkrh9nh.cloudfront.net/bein2/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports3.id" tvg-logo="https://iili.io/JhkQCrl.png" ch-number="813" group-title="NATIONAL SPORTS",beIN Sports 3 Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://d3j13axdkrh9nh.cloudfront.net/bein3/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports4.qa@MENA" tvg-logo="https://iili.io/JhkQo22.png" ch-number="814" group-title="NATIONAL SPORTS",beIN Sports 4 Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=125&type=drm&token=KITKATTV
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/2e55bc8199044c27b1dbb827af65a04f/index.mpd
-
-#EXTINF:-1 tvg-id="beINSports5.qa@MENA" tvg-logo="https://iili.io/JhkQzk7.png" ch-number="815" group-title="NATIONAL SPORTS",beIN Sports 5 Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=126&type=drm&token=KITKATTV
-https://d6m3sfa7e58z5.cloudfront.net/out/v1/fe4d00f07e2f43b789102b84b4d243a9/index.mpd
-
-#EXTINF:-1 tvg-id="Sportstars.id" tvg-logo="https://iili.io/JjzV4ol.png" ch-number="816" group-title="NATIONAL SPORTS",Sportstars
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
- 
-#EXTINF:-1 tvg-id="Sportstars2.id" tvg-logo="https://iili.io/JjzV89s.png" ch-number="817" group-title="NATIONAL SPORTS",Sportstars 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8
-
-#EXTINF:-1 tvg-id="Sportstars3.id" tvg-logo="https://iili.io/JjzVUNf.png" ch-number="818" group-title="NATIONAL SPORTS",Sportstars 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/ss3/index.m3u8
-
-#EXTINF:-1 tvg-id="Sportstars4.id" tvg-logo="https://iili.io/JjzV6V2.png" ch-number="819" group-title="NATIONAL SPORTS",Sportstars 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/ss4/index.m3u8
- 
-#EXTINF:-1 tvg-id="SoccerChannel.id" tvg-logo="https://iili.io/JjzVSAG.png" ch-number="820" group-title="NATIONAL SPORTS",Soccer Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/soccer/index.m3u8
- 
-#EXTINF:-1 tvg-id="TVRI Sport.id" tvg-logo="https://iili.io/JjzVLl9.png" ch-number="821" group-title="NATIONAL SPORTS",TVRI Sport
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
-
-#EXTINF:-1 tvg-id="FightSports.id" tvg-logo="https://iili.io/JjzVgt4.png" ch-number="822" group-title="NATIONAL SPORTS",Fight Sports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://dsgtq5sngxkde.cloudfront.net/fightsports/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportsPlus.uk" tvg-logo="https://iili.io/2G3hPwP.png" ch-number="823" group-title="BRITISH SPORTS",Sky Sports +
 #EXTVLCOPT:network-caching=1000
@@ -1996,13 +1873,20 @@ https://maruyatvph.com/con/ibc13.mpd
 https://maruyatvph.com/con/ptv4.mpd
 
 #EXTINF:-1 tvg-id="SIC.pt" tvg-logo="https://iili.io/JmosndF.png" ch-number="1262" group-title="PORTUGAL",SIC
-https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index.m3u8
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0"
+#EXTVLCOPT:http-origin=https://opto.sic.pt/
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4cce7421f2843fe94915343372ba185:a55effc1eb5ccf1af1c4f09abbb1cd39
+https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/5e99aa024db04f4a877d37ad9512ef24/index.mpd
  
 #EXTINF:-1 tvg-id="TVI.pt" tvg-logo="https://iili.io/JmosBg1.png" ch-number="1263" group-title="PORTUGAL",TVI
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0"
 #EXTVLCOPT:http-origin=https://tviplayer.iol.pt
 #EXTVLCOPT:http-referrer=https://tviplayer.iol.pt
-https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8
+https://raw.githubusercontent.com/dannyreis/M3UPT/main/M3U/TVI.m3u8
  
 #EXTINF:-1 tvg-id="RTP1.pt" tvg-logo="https://iili.io/BHmIQ0F.png" ch-number="1264" group-title="PORTUGAL",RTP 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
