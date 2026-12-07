@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTM3U url-tvg="https://www.open-epg.com/files/indonesia.xml, https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/refs/heads/main/visualradio.xml, https://www.open-epg.com/files/malaysia1.xml, https://www.open-epg.com/files/singapore2.xml, https://www.open-epg.com/files/singapore3.xml, https://www.open-epg.com/files/malaysia3.xml, https://www.open-epg.com/files/india.xml, https://www.open-epg.com/files/portugal.xml, https://www.open-epg.com/files/unitedkingdom.xml, https://www.open-epg.com/files/unitedstates11.xml, https://www.open-epg.com/files/unitedstates6.xml, https://www.open-epg.com/files/mexico1.xml, https://www.open-epg.com/files/mexico2.xml, https://www.open-epg.com/files/australia.xml, https://raw.githubusercontent.com/silverfb13/epgauto/refs/heads/main/epg.xml, https://www.open-epg.com/files/brazil.xml, https://www.open-epg.com/files/canada.xml, https://www.open-epg.com/files/france1.xml, https://www.open-epg.com/files/germany.xml, https://www.open-epg.com/files/austria1.xml, https://www.open-epg.com/files/switzerland3.xml, https://www.open-epg.com/files/ireland.xml, https://raw.githubusercontent.com/Nomenteros/Nomentero_Epg/refs/heads/master/Nomenteroguide.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Foxtel/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/DStv/za.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml, https://www.open-epg.com/files/netherlands.xml, https://www.open-epg.com/files/turkey5.xml, https://www.open-epg.com/files/turkey3.xml, https://www.open-epg.com/files/turkey5.xml, https://www.open-epg.com/files/italy3.xml, https://www.open-epg.com/files/argentina4.xml, https://www.open-epg.com/files/china3.xml, https://www.open-epg.com/files/hongkong4.xml, https://www.open-epg.com/files/hongkong3.xml, https://www.open-epg.com/files/chile2.xml, https://www.open-epg.com/files/poland.xml, www.open-epg.com/files/greece2.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/clickthecity_epg.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/dzmm.xml, https://raw.githubusercontent.com/BillyJoe0212/cignal.play-epg/refs/heads/main/cignal.xml, https://www.open-epg.com/files/sports1.xml, https://www.open-epg.com/files/korea1.xml, https://www.open-epg.com/files/serbia3.xml, https://www.open-epg.com/files/serbia1.xml, https://www.open-epg.com/files/bosnia2.xml, https://www.open-epg.com/files/saudiarabia.xml" refresh="3600"
+#EXTM3U url-tvg="https://www.open-epg.com/files/indonesia.xml, https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/refs/heads/main/visualradio.xml, https://www.open-epg.com/files/malaysia.xml, https://www.open-epg.com/files/singapore2.xml, https://www.open-epg.com/files/singapore3.xml, https://www.open-epg.com/files/india.xml, https://www.open-epg.com/files/portugal.xml, https://www.open-epg.com/files/unitedkingdom.xml, https://www.open-epg.com/files/unitedstates.xml, https://www.open-epg.com/files/mexico1.xml, https://www.open-epg.com/files/mexico2.xml, https://www.open-epg.com/files/australia.xml, https://raw.githubusercontent.com/silverfb13/epgauto/refs/heads/main/epg.xml, https://www.open-epg.com/files/brazil.xml, https://www.open-epg.com/files/canada.xml, https://www.open-epg.com/files/france1.xml, https://www.open-epg.com/files/germany.xml, https://www.open-epg.com/files/austria1.xml, https://www.open-epg.com/files/switzerland3.xml, https://www.open-epg.com/files/ireland.xml, https://raw.githubusercontent.com/Nomenteros/Nomentero_Epg/refs/heads/master/Nomenteroguide.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Foxtel/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/DStv/za.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml, https://www.open-epg.com/files/netherlands.xml, https://www.open-epg.com/files/turkey5.xml, https://www.open-epg.com/files/turkey3.xml, https://www.open-epg.com/files/turkey5.xml, https://www.open-epg.com/files/italy3.xml, https://www.open-epg.com/files/argentina4.xml, https://www.open-epg.com/files/china3.xml, https://www.open-epg.com/files/hongkong4.xml, https://www.open-epg.com/files/hongkong3.xml, https://www.open-epg.com/files/chile2.xml, https://www.open-epg.com/files/poland.xml, www.open-epg.com/files/greece2.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/clickthecity_epg.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/dzmm.xml, https://raw.githubusercontent.com/BillyJoe0212/cignal.play-epg/refs/heads/main/cignal.xml, https://www.open-epg.com/files/sports1.xml, https://www.open-epg.com/files/korea1.xml, https://www.open-epg.com/files/serbia3.xml, https://www.open-epg.com/files/serbia1.xml, https://www.open-epg.com/files/bosnia2.xml, https://www.open-epg.com/files/saudiarabia.xml" refresh="3600"
  
 #EXTINF:-1 tvg-id="SCTV.id" tvg-logo="https://iili.io/JMp3iiX.png" ch-number="1" group-title="NASIONAL",SCTV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -465,32 +465,32 @@ https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=04debf2846db9aa5ddc613906c59bd1b:a2ca63d93ac52b53c0af0bd4face4623
 https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/qtilvakokh/out/v1/2cb8ae16abad43918e7373de26ffa860/cenc.mpd
 
-#EXTINF:-1 tvg-id="USAHD.us" tvg-logo="https://iili.io/Jmo3RoP.png" ch-number="131" group-title="AMERICAN ENTERTAINMENT",USA Network
+#EXTINF:-1 tvg-id="USA.us" tvg-logo="https://iili.io/Jmo3RoP.png" ch-number="131" group-title="AMERICAN ENTERTAINMENT",USA Network
 https://tvsen6.aynaott.com/usa/index.m3u8
 
 #EXTINF:-1  tvg-id="EHD.us" tvg-logo="https://iili.io/FKniq5x.png" ch-number="132" group-title="AMERICAN ENTERTAINMENT",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
  
-#EXTINF:-1 tvg-id="TNTHD.us" tvg-logo="https://iili.io/Jmo35V1.png" ch-number="133" group-title="AMERICAN ENTERTAINMENT",TNT
+#EXTINF:-1 tvg-id="TNT.us" tvg-logo="https://iili.io/Jmo35V1.png" ch-number="133" group-title="AMERICAN ENTERTAINMENT",TNT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://pixelsport.tv/
 #EXTVLCOPT:http-icy-metadata=1
 https://hd.crisphd.top/play/pAVJjXWDXadNqa4ml_eoyJSO2iA8oqrCm7aKbssPYac/.m3u8
  
-#EXTINF:-1 tvg-id="TBSHD.us" tvg-logo="https://iili.io/Jmo37iF.png" ch-number="134" group-title="AMERICAN ENTERTAINMENT",TBS
+#EXTINF:-1 tvg-id="TBS.us" tvg-logo="https://iili.io/Jmo37iF.png" ch-number="134" group-title="AMERICAN ENTERTAINMENT",TBS
 http://104.255.88.155/tbs/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV4Asia.cn@SD" tvg-logo="https://iili.io/Jmo3WxI.png" ch-number="135" group-title="CHINESE ENTERTAINMENT",CCTV-4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-flashcon-digdayahd-1.dens.tv/h/h22/index.m3u8
 
-#EXTINF:-1 tvg-id="TVB Xing He HD.my" tvg-logo="https://iili.io/Jmo3wfn.png" ch-number="136" group-title="CHINESE ENTERTAINMENT",TVB Xing He
+#EXTINF:-1 tvg-id="TVBXingHe.my" tvg-logo="https://iili.io/Jmo3wfn.png" ch-number="136" group-title="CHINESE ENTERTAINMENT",TVB Xing He
 https://cdn.qd.je/163189.php?id=tvbxh
  
-#EXTINF:-1 tvg-id="TVBS Asia HD.my" tvg-logo="https://iili.io/Jmo3XVt.png" ch-number="137" group-title="CHINESE ENTERTAINMENT",TVBS Asia
+#EXTINF:-1 tvg-id="TVBSAsia.my" tvg-logo="https://iili.io/Jmo3XVt.png" ch-number="137" group-title="CHINESE ENTERTAINMENT",TVBS Asia
 http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 
-#EXTINF:-1 tvg-id="Astro AEC.my" tvg-logo="https://iili.io/qCYjcMX.png" ch-number="138" group-title="CHINESE ENTERTAINMENT",Astro AEC
+#EXTINF:-1 tvg-id="AstroAEC.my" tvg-logo="https://iili.io/qCYjcMX.png" ch-number="138" group-title="CHINESE ENTERTAINMENT",Astro AEC
 https://cdn.qd.je/163189.php?id=aec
   
 #EXTINF:-1 tvg-id="ABCAustralia.id" tvg-logo="https://iili.io/JmoKxjV.png" ch-number="140" group-title="WORLD ENTERTAINMENT",ABC Australia
@@ -503,7 +503,7 @@ https://absp-live.akamaized.net/dash/live/2099522/abc-au/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=7b5d15a7385546768aca9fd505ad5e16:f534393c84c1a9c17fa36bc3a4380981
 https://abslive.akamaized.net/dash/live/2099522/gmapt3/manifest.mpd
  
-#EXTINF:-1 tvg-id="TV5MONDE HD.sg" tvg-logo="https://iili.io/KhCjrlf.png" ch-number="142" group-title="EUROPEAN ENTERTAINMENT",TV5Monde
+#EXTINF:-1 tvg-id="TV5MONDE.sg" tvg-logo="https://iili.io/KhCjrlf.png" ch-number="142" group-title="EUROPEAN ENTERTAINMENT",TV5Monde
 https://ott.tv5monde.com/Content/HLS/Live/channel(seasie)/variant.m3u8
  
 #EXTINF:-1 tvg-id="435.dstv_com" tvg-logo="https://iili.io/BHm36e1.png" ch-number="143" group-title="EUROPEAN ENTERTAINMENT",RTP Mundo
@@ -529,19 +529,19 @@ https://dsgtq5sngxkde.cloudfront.net/musictv/index.m3u8
 #EXTINF:-1 tvg-id="MusikIndonesia.id@SD" ch-number="202" tvg-logo="https://iili.io/Jmny7Pj.png" group-title="MUSIC",Musik Indonesia
 http://202.150.165.66:8088/play/328-MusikIndonesia/index.m3u8
  
-#EXTINF:-1 tvg-id="HBO HD.sg" tvg-logo="https://iili.io/Jmo9Eg4.png" ch-number="301" group-title="GENERAL MOVIES",HBO
+#EXTINF:-1 tvg-id="HBO.sg" tvg-logo="https://iili.io/Jmo9Eg4.png" ch-number="301" group-title="GENERAL MOVIES",HBO
 https://maruyatvph.com/con/hbo.mpd
  
-#EXTINF:-1 tvg-id="HBO Family HD.sg" tvg-logo="https://iili.io/Jmo9css.png" ch-number="302" group-title="GENERAL MOVIES",HBO Family
+#EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://iili.io/Jmo9css.png" ch-number="302" group-title="GENERAL MOVIES",HBO Family
 http://202.150.165.66:8088/play/103-HBOFamily/index.m3u8
  
-#EXTINF:-1 tvg-id="HBO Hits HD.sg" tvg-logo="https://iili.io/Jmo90qG.png" ch-number="303" group-title="GENERAL MOVIES",HBO Hits
+#EXTINF:-1 tvg-id="HBOHits.sg" tvg-logo="https://iili.io/Jmo90qG.png" ch-number="303" group-title="GENERAL MOVIES",HBO Hits
 http://202.150.165.66:8088/play/102-HBOHits/index.m3u8
  
-#EXTINF:-1 tvg-id="HBO Signature HD.sg" tvg-logo="https://iili.io/Jmo911f.png" ch-number="304" group-title="GENERAL MOVIES",HBO Signature
+#EXTINF:-1 tvg-id="HBOSignature.sg" tvg-logo="https://iili.io/Jmo911f.png" ch-number="304" group-title="GENERAL MOVIES",HBO Signature
 http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8
  
-#EXTINF:-1 tvg-id="Cinemax HD.sg" tvg-logo="https://iili.io/Jmo95bt.png" ch-number="305" group-title="GENERAL MOVIES",Cinemax
+#EXTINF:-1 tvg-id="Cinemax.sg" tvg-logo="https://iili.io/Jmo95bt.png" ch-number="305" group-title="GENERAL MOVIES",Cinemax
 https://maruyatvph.com/con/cinemax.mpd
 
 #EXTINF:-1 tvg-id="StudioUniversal.id" tvg-logo="https://iili.io/2ckApiQ.png" ch-number="306" group-title="GENERAL MOVIES",Studio Universal
@@ -607,7 +607,7 @@ https://dsgtq5sngxkde.cloudfront.net/tvnmovies/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/thrill/index.m3u8
 
-#EXTINF:-1 tvg-id="cinema-one" tvg-logo="https://iili.io/JmoHb6b.png" ch-number="319" group-title="ASIAN MOVIES",Cinema One Philippines
+#EXTINF:-1 tvg-id="cinema-one" tvg-logo="https://iili.io/JmoHb6b.png" ch-number="319" group-title="ASIAN MOVIES",Cinema One
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=55eddd1e157e4c3b830866e4679e7032:525030e984567ba8df0af80660952368
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
@@ -706,7 +706,7 @@ https://vidio123.mikrofast.web.id/vidio/7052/index.mpd
 #EXTINF:-1 tvg-id="Cartoonito.id" tvg-logo="https://iili.io/JmoBXF1.png" ch-number="405" group-title="KIDS",Cartoonito
 https://maruyatvph.com/con/cartoonito.mpd
  
-#EXTINF:-1 tvg-id="Cartoon Network.sg" tvg-logo="https://iili.io/JmoBj8g.png" ch-number="406" group-title="KIDS",Cartoon Network
+#EXTINF:-1 tvg-id="CartoonNetwork.sg" tvg-logo="https://iili.io/JmoBj8g.png" ch-number="406" group-title="KIDS",Cartoon Network
 https://maruyatvph.com/con/cartoonnetwork.mpd
  
 #EXTINF:-1 tvg-id="Nickelodeon.id" tvg-logo="https://iili.io/JmoBluj.png" ch-number="407" group-title="KIDS",Nickelodeon
@@ -719,7 +719,7 @@ https://dsgtq5sngxkde.cloudfront.net/nikleodeon/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/nickjr/index.m3u8
  
-#EXTINF:-1 tvg-id="Cbeebies HD.sg" tvg-logo="https://iili.io/JmoBN9a.png" ch-number="409" group-title="KIDS",CBeebies
+#EXTINF:-1 tvg-id="CBeebies.sg" tvg-logo="https://iili.io/JmoBN9a.png" ch-number="409" group-title="KIDS",CBeebies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/cbeebies/index.m3u8
@@ -804,7 +804,7 @@ https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/liv
 #EXTINF:-1 tvg-id="CNNInternational.us@AsiaPacific" tvg-logo="https://iili.io/JhksTaS.png" ch-number="601" group-title="WORLD NEWS",CNN International
 https://jmp2.uk/stvp-GBBD8000016N
 
-#EXTINF:-1 tvg-id="BBC News HD.sg" tvg-logo="https://iili.io/Jhksqjs.png" ch-number="602" group-title="WORLD NEWS",BBC News
+#EXTINF:-1 tvg-id="BBCNews.sg" tvg-logo="https://iili.io/Jhksqjs.png" ch-number="602" group-title="WORLD NEWS",BBC News
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?ads.xumo_channelId=99951298
  
 #EXTINF:-1 tvg-id="AlJazeeraEnglish.id" tvg-logo="https://iili.io/oJd52OQ.png" ch-number="603" group-title="WORLD NEWS",Al Jazeera English
@@ -857,28 +857,28 @@ https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/live.m3u8
  
-#EXTINF:-1 tvg-id="CNNHD.us" tvg-logo="https://iili.io/JmKv9vn.png" ch-number="617" group-title="AMERICAN NEWS",CNN USA
+#EXTINF:-1 tvg-id="CNN.us" tvg-logo="https://iili.io/JmKv9vn.png" ch-number="617" group-title="AMERICAN NEWS",CNN USA
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p13.usnlive.com/stream/cnn.m3u8
 
-#EXTINF:-1 tvg-id="FNCHD.us" tvg-logo="https://iili.io/JmKvC37.png" ch-number="618" group-title="AMERICAN NEWS",Fox News
+#EXTINF:-1 tvg-id="FNC.us" tvg-logo="https://iili.io/JmKvC37.png" ch-number="618" group-title="AMERICAN NEWS",Fox News
 #EXTVLCOPT:network-caching=1000
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c9bf1cd050850bd473e001624d8592a8:6fe34ffe147bfd3fa523840b33adb8cb
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e1kazxucdb/out/v1/eb73c9c0f7ea49659a04f33c18297bcf/cenc.mpd
  
-#EXTINF:-1 tvg-id="FBNHD.us" tvg-logo="https://iili.io/JmKv3Q4.png" ch-number="619" group-title="AMERICAN NEWS",Fox Business
+#EXTINF:-1 tvg-id="FBN.us" tvg-logo="https://iili.io/JmKv3Q4.png" ch-number="619" group-title="AMERICAN NEWS",Fox Business
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=79927557448f87c7a520778e47e1028b:b1ee3bf5347bfcaade6aa82cd8cdb12d 
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sb6hjgpnqd/out/v1/6804abbf83904217b3857f03f80453c2/cenc.mpd
  
-#EXTINF:-1 tvg-id="BLOOMHD.us" tvg-logo="https://iili.io/Jhksfun.png" ch-number="620" group-title="AMERICAN NEWS",Bloomberg TV
+#EXTINF:-1 tvg-id="BLOOM.us" tvg-logo="https://iili.io/Jhksfun.png" ch-number="620" group-title="AMERICAN NEWS",Bloomberg TV
 https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
  
-#EXTINF:-1 tvg-id="CNBCHD.us" tvg-logo="https://iili.io/fYntTOl.png" ch-number="621" group-title="AMERICAN NEWS",CNBC US
+#EXTINF:-1 tvg-id="CNBC.us" tvg-logo="https://iili.io/fYntTOl.png" ch-number="621" group-title="AMERICAN NEWS",CNBC US
 http://4.30.180.36:8420/cnbc/index.m3u8?token=test
  
-#EXTINF:-1 tvg-id="MSNOWHD.us" tvg-logo="https://iili.io/KmIndzP.png" ch-number="622" group-title="AMERICAN NEWS",MS Now
+#EXTINF:-1 tvg-id="MSNow.us" tvg-logo="https://iili.io/KmIndzP.png" ch-number="622" group-title="AMERICAN NEWS",MS Now
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTVLCOPT:http-referrer=https://usnewson.com/
 https://p13.usnlive.com/stream/msnbc.m3u8
@@ -894,7 +894,7 @@ https://247v2.xyzstreams.st/?stream_id=newsnation&pro_id=sling&index.m3u8
 #EXTINF:-1 tvg-id="5df97894467dfa00091c873c" tvg-logo="https://iili.io/JmKvTjj.png" ch-number="625" group-title="AMERICAN NEWS",NBC News Now
 https://plex-xumoent-nbcnn-x17gi.fast.nbcuni.com/live/master.m3u8
  
-#EXTINF:-1 tvg-id="HLNHD.us" tvg-logo="https://iili.io/JmKvfG2.png" ch-number="626" group-title="AMERICAN NEWS",HLN
+#EXTINF:-1 tvg-id="HLN.us" tvg-logo="https://iili.io/JmKvfG2.png" ch-number="626" group-title="AMERICAN NEWS",HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
  
 #EXTINF:-1 tvg-id="5a6b92f6e22a617379789618" tvg-logo="https://iili.io/d9HAnkB.png" ch-number="627" group-title="AMERICAN NEWS",CBS News 24/7
@@ -903,7 +903,7 @@ https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/m
 #EXTINF:-1 tvg-id="6508be683a0d700008c534e4" tvg-logo="https://iili.io/JmKvHps.png" ch-number="628" group-title="AMERICAN NEWS",ABC News Live
 https://aegis-cloudfront-1.tubi.video/d6cbb0de-68e4-4f3b-82f9-bf5d526e0bde/index.m3u8
  
-#EXTINF:-1 tvg-id="One America News Network HD.us" tvg-logo="https://iili.io/JmKvRCQ.png" ch-number="629" group-title="AMERICAN NEWS",OAN
+#EXTINF:-1 tvg-id="OANN.us" tvg-logo="https://iili.io/JmKvRCQ.png" ch-number="629" group-title="AMERICAN NEWS",OAN
 #EXTVLCOPT:http-referrer=https://usnewson.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 https://p14.usnlive.com/stream/oann.m3u8
@@ -920,20 +920,20 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/abc83881886746b0802dc3e7ca2b
 #EXTINF:-1 tvg-id="sky.85" tvg-logo="https://iili.io/nZMLcLg.png" ch-number="633" group-title="AUSTRALIAN NEWS",News 24
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
  
-#EXTINF:-1 tvg-id="Astro Awani HD.my" tvg-logo="https://iili.io/nmM5EPa.png" ch-number="634" group-title="MALAY NEWS",Astro Awani
+#EXTINF:-1 tvg-id="AstroAwani.my" tvg-logo="https://iili.io/nmM5EPa.png" ch-number="634" group-title="MALAY NEWS",Astro Awani
 https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
  
-#EXTINF:-1 tvg-id="Berita RTM.my" tvg-logo="https://iili.io/JmKmOuf.png" ch-number="635" group-title="MALAY NEWS",Berita RTM
+#EXTINF:-1 tvg-id="BeritaRTM.my" tvg-logo="https://iili.io/JmKmOuf.png" ch-number="635" group-title="MALAY NEWS",Berita RTM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.63 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd?id=5
  
-#EXTINF:-1 tvg-id="Dewan Negara.my" tvg-logo="https://iili.io/JmFZQPn.png" ch-number="636" group-title="PARLIAMENTARY",Dewan Negara
+#EXTINF:-1 tvg-id="DewanNegara.my" tvg-logo="https://iili.io/JmFZQPn.png" ch-number="636" group-title="PARLIAMENTARY",Dewan Negara
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.63 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 https://d25tgymtnqzu8s.cloudfront.net/smil:negara/manifest.mpd?id=8
  
-#EXTINF:-1 tvg-id="Dewan Rakyat.my" tvg-logo="https://iili.io/JmFZDcG.png" ch-number="637" group-title="PARLIAMENTARY",Dewan Rakyat
+#EXTINF:-1 tvg-id="DewanRakyat.my" tvg-logo="https://iili.io/JmFZDcG.png" ch-number="637" group-title="PARLIAMENTARY",Dewan Rakyat
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.63 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 https://d25tgymtnqzu8s.cloudfront.net/smil:rakyat/manifest.mpd?id=7
@@ -1451,41 +1451,41 @@ https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u
 #EXTINF:-1 tvg-id="BandSports.br" tvg-logo="https://iili.io/JhkbW9p.png" ch-number="860" group-title="BRASILIAN SPORTS",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
  
-#EXTINF:-1 tvg-id="ESPNHD.us" tvg-logo="https://iili.io/JmoIfF2.png" ch-number="861" group-title="AMERICAN SPORTS",ESPN
+#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="https://iili.io/JmoIfF2.png" ch-number="861" group-title="AMERICAN SPORTS",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
  
-#EXTINF:-1 tvg-id="ESPN2HD.us" tvg-logo="https://iili.io/JmoI2nf.png" ch-number="862" group-title="AMERICAN SPORTS",ESPN 2
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://iili.io/JmoI2nf.png" ch-number="862" group-title="AMERICAN SPORTS",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
  
-#EXTINF:-1 tvg-id="ESPNEWSHD.us" tvg-logo="https://iili.io/JmoIqaS.png" ch-number="863" group-title="AMERICAN SPORTS",ESPN News
+#EXTINF:-1 tvg-id="ESPNews.us" tvg-logo="https://iili.io/JmoIqaS.png" ch-number="863" group-title="AMERICAN SPORTS",ESPN News
 #EXTVLCOPT:network-caching=1000
 https://m3usmart4k.gojo45749.workers.dev?id=2066
 
-#EXTINF:-1 tvg-id="ESPNDHD.us" tvg-logo="https://iili.io/JhkDvyB.png" ch-number="864" group-title="AMERICAN SPORTS",ESPN Deportes
+#EXTINF:-1 tvg-id="ESPND.us" tvg-logo="https://iili.io/JhkDvyB.png" ch-number="864" group-title="AMERICAN SPORTS",ESPN Deportes
 #EXTVLCOPT:network-caching=1000
 https://m3usmart4k.gojo45749.workers.dev?id=2061
  
-#EXTINF:-1 tvg-id="FS1HD.us" tvg-logo="https://iili.io/JmoIn99.png" ch-number="865" group-title="AMERICAN SPORTS",FS1
+#EXTINF:-1 tvg-id="FS1.us" tvg-logo="https://iili.io/JmoIn99.png" ch-number="865" group-title="AMERICAN SPORTS",FS1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tmpzbbdj9y/out/v1/962736723a534ba294e7592fef49827b/cenc.mpd
  
-#EXTINF:-1 tvg-id="FS2HD.us" tvg-logo="https://iili.io/Jmozgv1.png" ch-number="866" group-title="AMERICAN SPORTS",FS2
+#EXTINF:-1 tvg-id="FS2.us" tvg-logo="https://iili.io/Jmozgv1.png" ch-number="866" group-title="AMERICAN SPORTS",FS2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
 
-#EXTINF:-1 tvg-id="FXDEPHD.us" tvg-logo="https://iili.io/JhkDgZF.png" ch-number="867" group-title="AMERICAN SPORTS",Fox Deportes
+#EXTINF:-1 tvg-id="FOXDeportes.us" tvg-logo="https://iili.io/JhkDgZF.png" ch-number="867" group-title="AMERICAN SPORTS",Fox Deportes
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811 
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hm5nmxzgr4/out/v1/21aca259874c427c9ef9dc808b46f50f/cenc.mpd
 
-#EXTINF:-1 tvg-id="Fox Soccer Plus HD.us" tvg-logo="https://iili.io/JhkD6Ga.png" ch-number="868" group-title="AMERICAN SPORTS",Fox Soccer Plus
+#EXTINF:-1 tvg-id="FSP.us" tvg-logo="https://iili.io/JhkD6Ga.png" ch-number="868" group-title="AMERICAN SPORTS",Fox Soccer Plus
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/0rz24u91w9fbp407eceyc/master.m3u8
  
-#EXTINF:-1 tvg-id="CBSSNHD.us" tvg-logo="https://iili.io/JmoIJZG.png" ch-number="869" group-title="AMERICAN SPORTS",CBS Sports Network
+#EXTINF:-1 tvg-id="CBSSN.us" tvg-logo="https://iili.io/JmoIJZG.png" ch-number="869" group-title="AMERICAN SPORTS",CBS Sports Network
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
@@ -1495,10 +1495,10 @@ https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 tvg-id="TUDNU.us" tvg-logo="https://iili.io/JhkDVj9.png" ch-number="871" group-title="AMERICAN SPORTS",TUDN
+#EXTINF:-1 tvg-id="TUDN.us" tvg-logo="https://iili.io/JhkDVj9.png" ch-number="871" group-title="AMERICAN SPORTS",TUDN
 https://tkx.mp.lura.live/rest/v2/mcp/video/univision-tudn?anvack=8Q6d5qd2lubv3MRhZrh9xmoPC9Xzo64n
 
-#EXTINF:-1 tvg-id="GOLFHD.us" tvg-logo="https://iili.io/fkFxRS9.png" ch-number="872" group-title="AMERICAN SPORTS",Golf Channel
+#EXTINF:-1 tvg-id="GOLF.us" tvg-logo="https://iili.io/fkFxRS9.png" ch-number="872" group-title="AMERICAN SPORTS",Golf Channel
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1588,7 +1588,7 @@ https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/
 #KODIPROP:inputstream=inputstream.adaptive
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
  
-#EXTINF:-1 tvg-id="W Sport.my" tvg-logo="https://iili.io/Jmozz1p.png" ch-number="887" group-title="WORLD SPORTS",W-Sport
+#EXTINF:-1 tvg-id="WSport.my" tvg-logo="https://iili.io/Jmozz1p.png" ch-number="887" group-title="WORLD SPORTS",W-Sport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) Gecko/20100101 Firefox/144.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9e8888ac964d430cbfef9c922ee6714b:9b1dbd9f59a39a9ebaf1fb8e665a3ef3
@@ -1639,7 +1639,7 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bbclifestyle.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=d4b9d55410d24905920e57664a047116:d821110f280f4545ae0227d5784af199
 https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/205/205.mpd
  
-#EXTINF:-1 tvg-id="HGTV HD.sg" tvg-logo="https://iili.io/Jmo0xC7.png" ch-number="1107" group-title="LIFESTYLE",HGTV
+#EXTINF:-1 tvg-id="HGTV.sg" tvg-logo="https://iili.io/Jmo0xC7.png" ch-number="1107" group-title="LIFESTYLE",HGTV
 https://freem3u.xyz/api/live/play.m3u8?vid=99
  
 #EXTINF:-1 tvg-id="TLCSoutheastAsia.sg@SD" tvg-logo="https://iili.io/Jmo0AYb.png" ch-number="1108" group-title="LIFESTYLE",TLC
@@ -1684,7 +1684,7 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd?id=1
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd?id=2
 
-#EXTINF:-1 tvg-id="Okey.my" tvg-logo="https://iili.io/JmoScEg.png" ch-number="1203" group-title="MALAYSIA",Okey
+#EXTINF:-1 tvg-id="TVOkey.my" tvg-logo="https://iili.io/JmoScEg.png" ch-number="1203" group-title="MALAYSIA",Okey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.63 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/manifest.mpd?id=3
@@ -1701,26 +1701,26 @@ http://tv.cloudcdn.me/live.ts?channelId=93777&uid=10223&deviceMac=00:1A:79:07:07
 #EXTINF:-1 tvg-id="NTV7.my" tvg-logo="https://iili.io/JmoSaCF.png" ch-number="1207" group-title="MALAYSIA",DidikTV KPM
 http://tv.cloudcdn.me/live.ts?channelId=93771&uid=10223&deviceMac=00:1A:79:07:07:43
  
-#EXTINF:-1 tvg-id="Astro Ria.my" tvg-logo="https://iili.io/3maiFJn.png" ch-number="1208" group-title="MALAYSIA",Astro Ria
+#EXTINF:-1 tvg-id="AstroRia.my" tvg-logo="https://iili.io/3maiFJn.png" ch-number="1208" group-title="MALAYSIA",Astro Ria
 http://tv.cloudcdn.me:80/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:99:EC:D3
 
-#EXTINF:-1 tvg-id="Astro Prima.my" tvg-logo="https://iili.io/3maiKRs.png" ch-number="1209" group-title="MALAYSIA",Astro Prima
+#EXTINF:-1 tvg-id="AstroPrima.my" tvg-logo="https://iili.io/3maiKRs.png" ch-number="1209" group-title="MALAYSIA",Astro Prima
 http://tv.cloudcdn.me:80/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:99:EC:D3
 
-#EXTINF:-1 tvg-id="TV Sarawak.my" tvg-logo="https://iili.io/JmoS5hP.png" ch-number="1206" group-title="MALAYSIA",TVS
+#EXTINF:-1 tvg-id="TVS.my" tvg-logo="https://iili.io/JmoS5hP.png" ch-number="1206" group-title="MALAYSIA",TVS
 http://tv.cloudcdn.me:80/live.ts?channelId=132173&uid=10223&deviceMac=00:1A:79:99:EC:D3
  
-#EXTINF:-1 tvg-id="Channel 5.sg" tvg-logo="https://iili.io/JmoSiGe.png" ch-number="1211" group-title="SINGAPORE",Channel 5
+#EXTINF:-1 tvg-id="Channel5.sg" tvg-logo="https://iili.io/JmoSiGe.png" ch-number="1211" group-title="SINGAPORE",Channel 5
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc3767ece98a4bdeb39b9ad6b7b8d2fe:769e78dc02d8f73811c97e0f9d5f12fe
 https://tglmp02.akamaized.net/out/v1/a32e566460eb41ce9295b9c45fe25825/manifest.mpd
  
-#EXTINF:-1 tvg-id="Channel 8.sg" tvg-logo="https://iili.io/JmoSPn9.png" ch-number="1212" group-title="SINGAPORE",Channel 8
+#EXTINF:-1 tvg-id="Channel8.sg" tvg-logo="https://iili.io/JmoSPn9.png" ch-number="1212" group-title="SINGAPORE",Channel 8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=560e2a97335148708010f6abc6e01ff9:004327cdad8609155073663a7e404df6
 https://tglmp01.akamaized.net/out/v1/6043d36e1ffb4b52a959fb71b4bbcd31/manifest.mpd
  
-#EXTINF:-1 tvg-id="Channel U.sg" tvg-logo="https://iili.io/JmoSrjS.png" ch-number="1213" group-title="SINGAPORE",Channel U
+#EXTINF:-1 tvg-id="ChannelU.sg" tvg-logo="https://iili.io/JmoSrjS.png" ch-number="1213" group-title="SINGAPORE",Channel U
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3769532992d643028eedc46cdde65929:03d5b8832a997377a032bc04c6d18add
 https://tglmp04.akamaized.net/out/v1/0ba219dbd030477784e4a8104bd9e827/manifest.mpd
@@ -1730,42 +1730,42 @@ https://tglmp04.akamaized.net/out/v1/0ba219dbd030477784e4a8104bd9e827/manifest.m
 #KODIPROP:inputstream.adaptive.license_key=ee8f2493cd55453d917222c1a85212fd:07f5c76b976657fbdcc2085861f649bd
 https://tglmp02.akamaized.net/out/v1/0fa7dd7d7b6447478f26db79ea7c5779/manifest.mpd
  
-#EXTINF:-1 tvg-id="ABC (WABC) New York, NY HD.us" ch-number="1221" tvg-logo="https://iili.io/JmoUd6g.png" group-title="USA",ABC East
+#EXTINF:-1 tvg-id="WABCDT.us" ch-number="1221" tvg-logo="https://iili.io/JmoUd6g.png" group-title="USA",ABC East
 #EXTVLCOPT:http-referrer=https://tvnow.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8
  
-#EXTINF:-1 tvg-id="CBS (WCBS) New York, NY HD.us" ch-number="1222" tvg-logo="https://iili.io/JmoUFcJ.png" group-title="USA",CBS East
+#EXTINF:-1 tvg-id="WCBSDT.us" ch-number="1222" tvg-logo="https://iili.io/JmoUFcJ.png" group-title="USA",CBS East
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=421b7a258a557c073110d2bd0aa335ba:4d7481264fdffb9b7cc05bf490e62ad2
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/8kmy1rjdu3/out/v1/53c15187903449e6971e0817d79d7cca/cenc.mpd
 
-#EXTINF:-1 tvg-id="NBC (WNBC) New York, NY HD.us" tvg-logo="https://iili.io/JmoU3Fa.png" ch-number="1223" group-title="USA",NBC East
+#EXTINF:-1 tvg-id="WNBCDT.us" tvg-logo="https://iili.io/JmoU3Fa.png" ch-number="1223" group-title="USA",NBC East
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
 https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
 
-#EXTINF:-1 tvg-id="FOX (WNYW) New York, NY HD.us" tvg-logo="https://iili.io/JmoUJMF.png" ch-number="1224" group-title="USA",Fox East
+#EXTINF:-1 tvg-id="WNYWDT.us" tvg-logo="https://iili.io/JmoUJMF.png" ch-number="1224" group-title="USA",Fox East
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0cc2f872759c96de70237e6fa6de03d0:a879b1d38ed002d4018bce96f9219b8d
 https://otte.cache.aiv-cdn.net/sin-nitro/live/dash/enc/zpfs5hlgya/out/v1/84b1d591a23640178a8e8aa43c6e59a7/cenc.mpd
 
-#EXTINF:-1 tvg-id="Telemundo  East HD.us" tvg-logo="https://iili.io/d9H1TQV.png" ch-number="1225" group-title="USA",Telemundo East
+#EXTINF:-1 tvg-id="WNJUDT.us" tvg-logo="https://iili.io/d9H1TQV.png" ch-number="1225" group-title="USA",Telemundo East
 https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 
-#EXTINF:-1 tvg-id="CW  Network HD.us" tvg-logo="https://iili.io/2MTrtKg.png" ch-number="1226" group-title="USA",CW East
+#EXTINF:-1 tvg-id="WGNDT.us" tvg-logo="https://iili.io/2MTrtKg.png" ch-number="1226" group-title="USA",CW East
 http://23.237.104.106:8080/USA_WGN/index.m3u8
 
-#EXTINF:-1 tvg-id="Univision  Eastern Feed HD.us" tvg-logo="https://iili.io/JysWTYB.png" ch-number="1227" group-title="USA",Univision East
+#EXTINF:-1 tvg-id="WXTVDT.us" tvg-logo="https://iili.io/JysWTYB.png" ch-number="1227" group-title="USA",Univision East
 https://tkx.mp.lura.live/rest/v2/mcp/video/univision-uni?anvack=8Q6d5qd2lubv3MRhZrh9xmoPC9Xzo64n
 
-#EXTINF:-1 tvg-id="UniMás  Network Eastern HD.us" tvg-logo="https://iili.io/JysWukP.png" ch-number="1228" group-title="USA",UniMás East
+#EXTINF:-1 tvg-id="WFUTDT.us" tvg-logo="https://iili.io/JysWukP.png" ch-number="1228" group-title="USA",UniMás East
 https://tkx.mp.lura.live/rest/v2/mcp/video/univision-unimas?anvack=8Q6d5qd2lubv3MRhZrh9xmoPC9Xzo64n
   
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-logo="https://iili.io/d9BEhyQ.png" ch-number="1231" group-title="UK",BBC One
