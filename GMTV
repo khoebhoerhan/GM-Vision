@@ -48,8 +48,8 @@ https://rctiplus123.mikrofast.my.id/rctiplus/mnctv/redirect.m3u8
 https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8
  
 #EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://iili.io/JMp31cb.png" ch-number="9" group-title="NASIONAL",ANTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Vision+/11.3.7 (Linux; Android 14) ExoPlayerLib/2.19.1
 https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
  
 #EXTINF:-1 tvg-id="VTV.id" tvg-logo="https://iili.io/JMp3pb2.png" ch-number="10" group-title="NASIONAL",VTV
@@ -104,8 +104,9 @@ https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng
 http://khano.nng.cloudns.us/live/m3u8/id/ae5f9d6bcd610b6.m3u8
  
 #EXTINF:-1 tvg-id="tvOne.id" tvg-logo="https://iili.io/JV3xDo7.png" ch-number="25" group-title="NATIONAL NEWS",tvOne
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://flv.intechmedia.net/live/ch109.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
  
 #EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://iili.io/JV3x4Fs.png" ch-number="26" group-title="NATIONAL NEWS",iNews
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -646,7 +647,7 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeaction/default/manifest.mpd
 #EXTINF:-1 tvg-id="SONYMAX.in" tvg-logo="https://iili.io/JmoHMGa.png" ch-number="326" group-title="HINDI MOVIES",Sony Max
 http://103.135.253.32:8080/Sony-Max-HD/index.m3u8
   
-#EXTINF:-1 tvg-id="KBS Drama" tvg-logo="https://iili.io/JmnpjvS.png" ch-number="351" group-title="WORLD SERIES",KBS Drama
+#EXTINF:-1 tvg-id="KBSDrama.kr" tvg-logo="https://iili.io/JmnpjvS.png" ch-number="351" group-title="WORLD SERIES",KBS Drama
 http://koreatv.dothome.co.kr/kbsdrama.php
 
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-logo="https://iili.io/Jmo29TB.png" ch-number="352" group-title="WORLD SERIES",TF1 Series Films
@@ -2162,7 +2163,7 @@ http://43.137.43.57/get_channel.php?channel=jtbc
 #EXTINF:-1 tvg-id="tvN.kr" tvg-logo="https://iili.io/2UfQSCF.png" ch-number="1396" group-title="KOREA",tvN
 http://43.137.43.57/get_channel.php?channel=tvn
 
-#EXTINF:-1 tvg-id="tvN SHOW.kr" tvg-logo="https://iili.io/2UfQUEg.png" ch-number="1397" group-title="KOREA",tvN Show
+#EXTINF:-1 tvg-id="tvNSHOW.kr" tvg-logo="https://iili.io/2UfQUEg.png" ch-number="1397" group-title="KOREA",tvN Show
 https://setting.qkim.net/alive/api/url.m3u8?m=web_play&s=tving&i=C01141&q=FHD&apikey=TQDUYRMX4P&u=Y
 
 #EXTINF:-1 tvg-id="TV조선" tvg-logo="https://iili.io/JmoiHnp.png" ch-number="1398" group-title="KOREA",TV Chosun
