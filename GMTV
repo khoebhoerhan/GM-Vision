@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTM3U url-tvg="https://www.open-epg.com/files/indonesia.xml, https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/refs/heads/main/visualradio.xml, https://www.open-epg.com/files/malaysia.xml, https://www.open-epg.com/files/singapore2.xml, https://www.open-epg.com/files/singapore3.xml, https://www.open-epg.com/files/india.xml, https://www.open-epg.com/files/portugal.xml, https://www.open-epg.com/files/unitedkingdom.xml, https://www.open-epg.com/files/unitedstates.xml, https://www.open-epg.com/files/mexico1.xml, https://www.open-epg.com/files/mexico2.xml, https://www.open-epg.com/files/australia.xml, https://raw.githubusercontent.com/silverfb13/epgauto/refs/heads/main/epg.xml, https://www.open-epg.com/files/brazil.xml, https://www.open-epg.com/files/canada.xml, https://www.open-epg.com/files/france1.xml, https://www.open-epg.com/files/germany.xml, https://www.open-epg.com/files/austria1.xml, https://www.open-epg.com/files/switzerland3.xml, https://www.open-epg.com/files/ireland.xml, https://raw.githubusercontent.com/Nomenteros/Nomentero_Epg/refs/heads/master/Nomenteroguide.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Foxtel/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/DStv/za.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml, https://www.open-epg.com/files/netherlands.xml, https://www.open-epg.com/files/turkey5.xml, https://www.open-epg.com/files/turkey3.xml, https://www.open-epg.com/files/turkey5.xml, https://www.open-epg.com/files/italy3.xml, https://www.open-epg.com/files/argentina4.xml, https://www.open-epg.com/files/china3.xml, https://www.open-epg.com/files/hongkong4.xml, https://www.open-epg.com/files/hongkong3.xml, https://www.open-epg.com/files/chile2.xml, https://www.open-epg.com/files/poland.xml, www.open-epg.com/files/greece2.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/clickthecity_epg.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/dzmm.xml, https://raw.githubusercontent.com/BillyJoe0212/cignal.play-epg/refs/heads/main/cignal.xml, https://www.open-epg.com/files/sports1.xml, https://www.open-epg.com/files/korea1.xml, https://www.open-epg.com/files/serbia3.xml, https://www.open-epg.com/files/serbia1.xml, https://www.open-epg.com/files/bosnia2.xml, https://www.open-epg.com/files/saudiarabia.xml" refresh="3600"
+#EXTM3U url-tvg="https://www.open-epg.com/files/indonesia.xml, https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/refs/heads/main/visualradio.xml, https://www.open-epg.com/files/malaysia.xml, https://www.open-epg.com/files/singapore.xml, https://www.open-epg.com/files/india.xml, https://www.open-epg.com/files/portugal.xml, https://www.open-epg.com/files/unitedkingdom.xml, https://www.open-epg.com/files/unitedstates.xml, https://www.open-epg.com/files/mexico.xml, https://www.open-epg.com/files/australia.xml, https://raw.githubusercontent.com/silverfb13/epgauto/refs/heads/main/epg.xml, https://www.open-epg.com/files/brazil.xml, https://www.open-epg.com/files/canada.xml, https://www.open-epg.com/files/france.xml, https://www.open-epg.com/files/germany.xml, https://www.open-epg.com/files/austria1.xml, https://www.open-epg.com/files/switzerland.xml, https://www.open-epg.com/files/ireland.xml, https://raw.githubusercontent.com/Nomenteros/Nomentero_Epg/refs/heads/master/Nomenteroguide.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkyGo/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Foxtel/epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/DStv/za.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml, https://www.open-epg.com/files/netherlands.xml, https://www.open-epg.com/files/turkey.xml, https://www.open-epg.com/files/italy.xml, https://www.open-epg.com/files/poland.xml, https://www.open-epg.com/files/philippines.xml, https://raw.githubusercontent.com/atone77721/CIGNAL_EPG/refs/heads/main/dzmm.xml, https://raw.githubusercontent.com/BillyJoe0212/cignal.play-epg/refs/heads/main/cignal.xml, ttps://www.open-epg.com/files/korea.xml, https://www.open-epg.com/files/bosnia2.xml, https://www.open-epg.com/files/saudiarabia.xml" refresh="3600"
  
 #EXTINF:-1 tvg-id="SCTV.id" tvg-logo="https://iili.io/JMp3iiX.png" ch-number="1" group-title="NASIONAL",SCTV
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
@@ -842,7 +842,7 @@ https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-logo="https://iili.io/JhksoG4.png" ch-number="612" group-title="WORLD NEWS",CGTN
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
  
-#EXTINF:-1 tvg-id="TRT WORLD.tr" tvg-logo="https://iili.io/Jhks06Q.png" ch-number="613" group-title="WORLD NEWS",TRT World
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-logo="https://iili.io/Jhks06Q.png" ch-number="613" group-title="WORLD NEWS",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
  
 #EXTINF:-1 tvg-id="NHKWorld.uk" tvg-logo="https://iili.io/Jhks7wu.png" ch-number="614" group-title="WORLD NEWS",NHK World Japan
@@ -971,13 +971,13 @@ http://170.83.16.50/BAND_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="RECORD NEWS" tvg-logo="https://iili.io/Jhv9P7j.png" ch-number="647" group-title="BRASILIAN NEWS",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
  
-#EXTINF:-1 tvg-id="anc" tvg-logo="https://iili.io/JmFyHGI.png" ch-number="648" group-title="PINOY NEWS",ANC
+#EXTINF:-1 tvg-id="ANC.ph" tvg-logo="https://iili.io/JmFyHGI.png" ch-number="648" group-title="PINOY NEWS",ANC
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b6d6e536f8fa4d8b93627af0128cf00d:e73c8dcfdea374ae576ced342f6c73a2
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
 https://absp-live.akamaized.net/dash/live/2099522/anc-ph3/manifest.mpd?
 
-#EXTINF:-1 tvg-id="bilyonaryoch" tvg-logo="https://iili.io/2EyTX1V.png" ch-number="649" group-title="PINOY NEWS",BNC
+#EXTINF:-1 tvg-id="BilyonaryoNewsChannel.ph" tvg-logo="https://iili.io/2EyTX1V.png" ch-number="649" group-title="PINOY NEWS",BNC
 https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8
 
 #EXTINF:-1 tvg-id="onenews_hd1" tvg-logo="https://iili.io/JyPHDEg.png" ch-number="650" group-title="PINOY NEWS",One News
@@ -1069,7 +1069,7 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/in
 #EXTINF:-1 tvg-id="News24.in" tvg-logo="https://iili.io/JbnKAhv.png" ch-number="678" group-title="HINDI NEWS",News 24
 https://vidcdn.vidgyor.com/news24-origin/liveabr/news24-origin/live_720p/chunks.m3u8
 
-#EXTINF:-1 tvg-id="CNN EN ESPAÑOL.mx" tvg-logo="https://iili.io/Jmf9Yve.png" ch-number="679" group-title="SPANISH NEWS",CNN en Español
+#EXTINF:-1 tvg-id="CNNEnEspanol.mx" tvg-logo="https://iili.io/Jmf9Yve.png" ch-number="679" group-title="SPANISH NEWS",CNN en Español
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
  
 #EXTINF:-1 tvg-id="24 Horas" tvg-logo="https://iili.io/feWupNp.png" ch-number="680" group-title="SPANISH NEWS",24h
@@ -1086,7 +1086,7 @@ https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
  
-#EXTINF:-1 tvg-id="Russia Today HD.mx" tvg-logo="https://iili.io/JhksYZb.png" ch-number="684" group-title="SPANISH NEWS",RT Español
+#EXTINF:-1 tvg-id="RussiaToday.mx" tvg-logo="https://iili.io/JhksYZb.png" ch-number="684" group-title="SPANISH NEWS",RT Español
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
@@ -1103,7 +1103,7 @@ https://cloud.odysee.live/content/df0a443c1e8e53babc41fede14548c9b5fd1a6d2/live.
 #EXTINF:-1 tvg-id="France24.fr" tvg-logo="https://iili.io/Jhks5ue.png" ch-number="687" group-title="FRENCH NEWS",France 24
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
  
-#EXTINF:-1 tvg-id="Euronews F.ch" tvg-logo="https://iili.io/JhksR99.png" ch-number="688" group-title="FRENCH NEWS",Euronews Français
+#EXTINF:-1 tvg-id="EuronewsF.ch" tvg-logo="https://iili.io/JhksR99.png" ch-number="688" group-title="FRENCH NEWS",Euronews Français
 http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/60d35bcaf1ff4a00078af0a6livestitch/master.m3u8?deviceDNT=%7BTARGETOPT%7D&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceType=samsung-tvplus&deviceMake=samsung
  
 #EXTINF:-1 tvg-id="BFMTV.fr" tvg-logo="https://iili.io/JhvH1vj.png" ch-number="689" group-title="FRENCH NEWS",BFMTV
@@ -1146,10 +1146,10 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25084/euronews-de.m3u8
 #EXTINF:-1 tvg-id="Russia Today.de" tvg-logo="https://iili.io/JyrZw4S.png" ch-number="700" group-title="GERMAN NEWS",RT DE
 https://rt-ger.rttv.com/live/rtdeutsch/playlist.m3u8
  
-#EXTINF:-1 tvg-id="Euronews I.ch" tvg-logo="https://iili.io/JhksR99.png" ch-number="701" group-title="ITALIAN NEWS",Euronews Italiano
+#EXTINF:-1 tvg-id="EuronewsI.ch" tvg-logo="https://iili.io/JhksR99.png" ch-number="701" group-title="ITALIAN NEWS",Euronews Italiano
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/euronews-it.m3u8
  
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://iili.io/JbnqIWv.png" ch-number="702" group-title="ITALIAN NEWS",Rai News 24
+#EXTINF:-1 tvg-id="RaiNews.it" tvg-logo="https://iili.io/JbnqIWv.png" ch-number="702" group-title="ITALIAN NEWS",Rai News 24
 https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8
  
 #EXTINF:-1 tvg-id="ICIRDI.ca" tvg-logo="https://iili.io/JmK3A8P.png" ch-number="703" group-title="CANADIAN NEWS",Ici RDI
@@ -1180,10 +1180,10 @@ https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl" tvg-logo="https://iili.io/JhksR99.png" ch-number="710" group-title="POLISH NEWS",Euronews Polska
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
  
-#EXTINF:-1 tvg-id="Al Jazeera.ch" tvg-logo="https://iili.io/oJdBA7t.png" ch-number="711" group-title="ARABIC NEWS",Al Jazeera Channel
+#EXTINF:-1 tvg-id="ALJAZEERAARABIC.tr" tvg-logo="https://iili.io/oJdBA7t.png" ch-number="711" group-title="ARABIC NEWS",Al Jazeera Channel
 https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://iili.io/oJdBRkX.png" ch-number="712" group-title="ARABIC NEWS",Al Jazeera Now
+#EXTINF:-1 tvg-id="ALJAZEERANOW.tr" tvg-logo="https://iili.io/oJdBRkX.png" ch-number="712" group-title="ARABIC NEWS",Al Jazeera Now
 https://live-hls-web-aja2-ll-gcp.thehlive.com/AJA2/index.m3u8
  
 #EXTINF:-1 tvg-id="AlArabiyaAr.sa" tvg-logo="https://iili.io/JmKtSG1.png" ch-number="713" group-title="ARABIC NEWS",Al Arabiya
@@ -1198,19 +1198,19 @@ https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabiaAr.sa" tvg-logo="https://iili.io/2M8dyrv.png" ch-number="716" group-title="ARABIC NEWS",Sky News Arabia
 https://stream.skynewsarabia.com/hls/sna_720.m3u8
 
-#EXTINF:-1 tvg-logo="https://iili.io/2iOxxCN.png" ch-number="717" group-title="ARABIC NEWS",BBC News Arabia
+#EXTINF:-1 tvg-id="BBCArabic.ch" tvg-logo="https://iili.io/2iOxxCN.png" ch-number="717" group-title="ARABIC NEWS",BBC News Arabia
 https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
 
 #EXTINF:-1 tvg-id="CNBCArabiaAr.sa" tvg-logo="https://iili.io/fYnbB8G.png" ch-number="718" group-title="ARABIC NEWS",CNBC Arabia
 https://cnbc-live.akamaized.net/cnbc/master_1080p.m3u8
  
-#EXTINF:-1 tvg-id="TRT EL ARABIA.tr" tvg-logo="https://iili.io/JmKtkZB.png" ch-number="719" group-title="ARABIC NEWS",TRT Arabi
+#EXTINF:-1 tvg-id="TRTElArabiya.tr" tvg-logo="https://iili.io/JmKtkZB.png" ch-number="719" group-title="ARABIC NEWS",TRT Arabi
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
  
 #EXTINF:-1 tvg-id="France24Ar.sa" tvg-logo="https://iili.io/Jhks5ue.png" ch-number="720" group-title="ARABIC NEWS",France 24 Arabic
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
  
-#EXTINF:-1 tvg-logo="https://iili.io/Jhksu87.png" ch-number="721" group-title="ARABIC NEWS",DW Arabic
+#EXTINF:-1 tvg-id="DWarabic.ch" tvg-logo="https://iili.io/Jhksu87.png" ch-number="721" group-title="ARABIC NEWS",DW Arabic
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/stream05/streamPlaylist.m3u8
@@ -1221,25 +1221,25 @@ https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN Arabic.ae" tvg-logo="https://iili.io/JmKtejV.png" ch-number="723" group-title="ARABIC NEWS",CGTN Arabic
 https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CNN TÜRK.tr" tvg-logo="https://iili.io/JmKHVTJ.png" ch-number="724" group-title="TURKISH NEWS",CNN Türk
+#EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://iili.io/JmKHVTJ.png" ch-number="724" group-title="TURKISH NEWS",CNN Türk
 http://85.117.61.84/cnnturk/index.m3u8
  
-#EXTINF:-1 tvg-id="BLOOMBERG HT.tr" tvg-logo="https://iili.io/JmKHjBp.png" ch-number="725" group-title="TURKISH NEWS",Bloomberg HT
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-logo="https://iili.io/JmKHjBp.png" ch-number="725" group-title="TURKISH NEWS",Bloomberg HT
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 
-#EXTINF:-1 tvg-id="CNBC e.tr" tvg-logo="https://iili.io/qPWmoS2.png" ch-number="726" group-title="TURKISH NEWS",CNBC-e
+#EXTINF:-1 tvg-id="CNBCE.tr" tvg-logo="https://iili.io/qPWmoS2.png" ch-number="726" group-title="TURKISH NEWS",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
  
-#EXTINF:-1 tvg-id="TRT HABER.tr" tvg-logo="https://iili.io/JmKHwEN.png" ch-number="727" group-title="TURKISH NEWS",TRT Haber
+#EXTINF:-1 tvg-id="TRTHaber.tr" tvg-logo="https://iili.io/JmKHwEN.png" ch-number="727" group-title="TURKISH NEWS",TRT Haber
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
  
-#EXTINF:-1 tvg-id="A HABER.tr" tvg-logo="https://iili.io/JmKHvvn.png" ch-number="728" group-title="TURKISH NEWS",A Haber
+#EXTINF:-1 tvg-id="AHaber.tr" tvg-logo="https://iili.io/JmKHvvn.png" ch-number="728" group-title="TURKISH NEWS",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
  
 #EXTINF:-1 tvg-id="HABER GLOBAL.tr" tvg-logo="https://iili.io/JmKHWhv.png" ch-number="729" group-title="TURKISH NEWS",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
  
-#EXTINF:-1 tvg-id="HABERTÜRK.tr" tvg-logo="https://iili.io/JmKHEkg.png" ch-number="730" group-title="TURKISH NEWS",Habertürk
+#EXTINF:-1 tvg-id="HABERTURKTV.tr" tvg-logo="https://iili.io/JmKHEkg.png" ch-number="730" group-title="TURKISH NEWS",Habertürk
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
  
 #EXTINF:-1 tvg-id="NTV.tr" tvg-logo="https://iili.io/JmKHXQR.png" ch-number="731" group-title="TURKISH NEWS",NTV
@@ -1248,16 +1248,16 @@ http://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8
 #EXTINF:-1 tvg-id="24.tr" tvg-logo="https://iili.io/JmKHkYX.png" ch-number="732" group-title="TURKISH NEWS",24
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
 
-#EXTINF:-1 tvg-id="TV 100.tr" tvg-logo="https://iili.io/2XBndap.png" ch-number="733" group-title="TURKISH NEWS",tv100
+#EXTINF:-1 tvg-id="Tv100.tr" tvg-logo="https://iili.io/2XBndap.png" ch-number="733" group-title="TURKISH NEWS",tv100
 https://tv.ensonhaber.com/tv100/tv100.m3u8
 
-#EXTINF:-1 tvg-id="TGRT HABER.tr" tvg-logo="https://iili.io/JmKHN4I.png" ch-number="734" group-title="TURKISH NEWS",TGRT Haber
+#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-logo="https://iili.io/JmKHN4I.png" ch-number="734" group-title="TURKISH NEWS",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
  
-#EXTINF:-1 tvg-id="TVNET HD.tr" tvg-logo="https://iili.io/JmKHe2t.png" ch-number="735" group-title="TURKISH NEWS",tvnet
+#EXTINF:-1 tvg-id="TVNet.tr" tvg-logo="https://iili.io/JmKHe2t.png" ch-number="735" group-title="TURKISH NEWS",tvnet
 https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 
-#EXTINF:-1 tvg-id="EKOTÜRK.tr" tvg-logo="https://iili.io/K0bWIBn.png" ch-number="736" group-title="TURKISH NEWS",Ekotürk
+#EXTINF:-1 tvg-id="EKOTURKTV.tr" tvg-logo="https://iili.io/K0bWIBn.png" ch-number="736" group-title="TURKISH NEWS",Ekotürk
 https://cdn.ekoturk.net/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="417.dstv_com" tvg-logo="https://iili.io/JmKwef9.png" ch-number="737" group-title="AFRICAN NEWS",Africanews English
@@ -1545,32 +1545,32 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ccupb3gevq/
 #KODIPROP:inputstream.adaptive.license_key=8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
 
-#EXTINF:-1 tvg-id="FOX Sports.mx" tvg-logo="https://iili.io/npwuREb.png" ch-number="880" group-title="MEXICAN SPORTS",Nación Deportes
+#EXTINF:-1 tvg-id="FOXSports.mx" tvg-logo="https://iili.io/npwuREb.png" ch-number="880" group-title="MEXICAN SPORTS",Nación Deportes
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2fbdaa3bea0d0323ae011b318d1db716:8726ef7eaf5b9dce15fb6aa9f80bd53f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
 
-#EXTINF:-1 tvg-id="FOX Sports 2.mx" tvg-logo="https://iili.io/npwWIwu.png" ch-number="881" group-title="MEXICAN SPORTS",Nación Deportes 2
+#EXTINF:-1 tvg-id="FOXSports2.mx" tvg-logo="https://iili.io/npwWIwu.png" ch-number="881" group-title="MEXICAN SPORTS",Nación Deportes 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
 
-#EXTINF:-1 tvg-id="FOX Sports 3.mx" tvg-logo="https://iili.io/npwWAnj.png" ch-number="882" group-title="MEXICAN SPORTS",Nación Deportes 3
+#EXTINF:-1 tvg-id="FOXSports3.mx" tvg-logo="https://iili.io/npwWAnj.png" ch-number="882" group-title="MEXICAN SPORTS",Nación Deportes 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11c8c1c2ef0385cf1e64d44bb9c3a395:5769730ffbdc4b2fd8945929d9ace063
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
 
-#EXTINF:-1 tvg-id="FOX SPORTS PREMIUM.mx" tvg-logo="https://iili.io/npwWTZb.png" ch-number="883" group-title="MEXICAN SPORTS",Nación Deportes Premium 
+#EXTINF:-1 tvg-id="FOXSPORTSPREMIUM.mx" tvg-logo="https://iili.io/npwWTZb.png" ch-number="883" group-title="MEXICAN SPORTS",Nación Deportes Premium 
 #KODIPROP:inputstreamaddon=inputstream.adaptive 
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=clearkey 
 #KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426 
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
-#EXTINF:-1 tvg-id="TUDN.mx" tvg-logo="https://iili.io/JhkDVj9.png" ch-number="884" group-title="MEXICAN SPORTS",TUDN
+#EXTINF:-1 tvg-id="TDN.mx" tvg-logo="https://iili.io/JhkDVj9.png" ch-number="884" group-title="MEXICAN SPORTS",TUDN
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1836,22 +1836,22 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="Futura.br" tvg-logo="https://iili.io/JmoU1V9.png" ch-number="1248" group-title="BRASIL",Futura
 https://stmv1.transmissaodigital.com/ronald6259/ronald6259/playlist.m3u8
  
-#EXTINF:-1 tvg-id="gma" tvg-logo="https://iili.io/doB6999.png" ch-number="1251" group-title="PHILIPPINES",GMA
+#EXTINF:-1 tvg-id="GMA.ph" tvg-logo="https://iili.io/doB6999.png" ch-number="1251" group-title="PHILIPPINES",GMA
 https://maruyatvph.com/con/gma7.mpd
 
-#EXTINF:-1 tvg-id="gtv" tvg-logo="https://iili.io/d9AMggR.png" ch-number="1252" group-title="PHILIPPINES",GTV
+#EXTINF:-1 tvg-id="GTV.ph" tvg-logo="https://iili.io/d9AMggR.png" ch-number="1252" group-title="PHILIPPINES",GTV
 https://maruyatvph.com/con/gtv.mpd
 
-#EXTINF:-1 tvg-id="kapamilya-channel" tvg-logo="https://iili.io/qMABzBf.png" ch-number="1253" group-title="PHILIPPINES",Kapamilya Channel
+#EXTINF:-1 tvg-id="KapamilyaChannel.ph" tvg-logo="https://iili.io/qMABzBf.png" ch-number="1253" group-title="PHILIPPINES",Kapamilya Channel
 http://roch.ph/mike/mike123/35.m3u8
 
-#EXTINF:-1 tvg-logo="https://iili.io/qMABqmX.png" ch-number="1254" group-title="PHILIPPINES",AllTV
+#EXTINF:-1 tvg-id="KapamilyaChannel.ph" tvg-logo="https://iili.io/qMABqmX.png" ch-number="1254" group-title="PHILIPPINES",AllTV
 https://maruyatvph.com/con/alltv.mpd
 
-#EXTINF:-1 tvg-id="a2z" tvg-logo="https://iili.io/2EyRuLJ.png" ch-number="1255" group-title="PHILIPPINES",A2Z
+#EXTINF:-1 tvg-id="cg_a2z" tvg-logo="https://iili.io/2EyRuLJ.png" ch-number="1255" group-title="PHILIPPINES",A2Z
 https://maruyatvph.com/con/a2z.mpd
 
-#EXTINF:-1 tvg-id="jeepney-tv" tvg-logo="https://iili.io/2rUht8G.png" ch-number="1256" group-title="PHILIPPINES",Jeepney TV
+#EXTINF:-1 tvg-id="JeepneyTV.ph" tvg-logo="https://iili.io/2rUht8G.png" ch-number="1256" group-title="PHILIPPINES",Jeepney TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dc9fec234a5841bb8d06e92042c741ec:225676f32612dc803cb4d0f950d063d0
 #KODIPROP:inputstream.adaptive.common_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36&Referer=https://www.iwanttfc.com/&Origin=https://www.iwanttfc.com
@@ -1863,13 +1863,13 @@ https://maruyatvph.com/con/tv5.mpd
 #EXTINF:-1 tvg-id="rptv" tvg-logo="https://iili.io/JmUF7Wv.png" ch-number="1258" group-title="PHILIPPINES",RPTV
 https://maruyatvph.com/con/rptv.mpd
 
-#EXTINF:-1 tvg-id="net-25" tvg-logo="https://iili.io/2rUIs5J.png" ch-number="1259" group-title="PHILIPPINES",Net 25
+#EXTINF:-1 tvg-id="Net25.ph" tvg-logo="https://iili.io/2rUIs5J.png" ch-number="1259" group-title="PHILIPPINES",Net 25
 https://maruyatvph.com/con/net25.mpd
  
-#EXTINF:-1 tvg-id="ibc-tv-13" tvg-logo="https://iili.io/2EyXabj.png" ch-number="1260" group-title="PHILIPPINES",IBC
+#EXTINF:-1 tvg-id="IBCTV13.ph" tvg-logo="https://iili.io/2EyXabj.png" ch-number="1260" group-title="PHILIPPINES",IBC
 https://maruyatvph.com/con/ibc13.mpd
 
-#EXTINF:-1 tvg-id="ptv" tvg-logo="https://iili.io/2EyRTXa.png" ch-number="1261" group-title="PHILIPPINES",PTV
+#EXTINF:-1 tvg-id="PTV4.ph" tvg-logo="https://iili.io/2EyRTXa.png" ch-number="1261" group-title="PHILIPPINES",PTV
 https://maruyatvph.com/con/ptv4.mpd
 
 #EXTINF:-1 tvg-id="SIC.pt" tvg-logo="https://iili.io/JmosndF.png" ch-number="1262" group-title="PORTUGAL",SIC
@@ -2021,23 +2021,23 @@ https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLZWEI.de" tvg-logo="https://iili.io/Jmoro4n.png" ch-number="1307" group-title="GERMANY",RTL Zwei
 https://s6.hopslan.com/rtl2q/index.m3u8
 
-#EXTINF:-1 tvg-id="Rai 1.it" tvg-logo="https://iili.io/Jmo4QWB.png" ch-number="1311" group-title="ITALY",Rai 1
+#EXTINF:-1 tvg-id="Rai1.it" tvg-logo="https://iili.io/Jmo4QWB.png" ch-number="1311" group-title="ITALY",Rai 1
 https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
  
-#EXTINF:-1 tvg-id="Rai 2.it" tvg-logo="https://iili.io/Jmo4ZiP.png" ch-number="1312" group-title="ITALY",Rai 2
+#EXTINF:-1 tvg-id="Rai2.it" tvg-logo="https://iili.io/Jmo4ZiP.png" ch-number="1312" group-title="ITALY",Rai 2
 https://ilglobotv-live.akamaized.net/channels/RAI2/Live.m3u8
 
-#EXTINF:-1 tvg-id="Rai 3.it" tvg-logo="https://iili.io/Jmo4Df1.png" ch-number="1313" group-title="ITALY",Rai 3
+#EXTINF:-1 tvg-id="Rai3.it" tvg-logo="https://iili.io/Jmo4Df1.png" ch-number="1313" group-title="ITALY",Rai 3
 https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canale 5.it" tvg-logo="https://iili.io/d93woZP.png" ch-number="1315" group-title="ITALY",Canale 5
+#EXTINF:-1 tvg-id="Canale5.it" tvg-logo="https://iili.io/d93woZP.png" ch-number="1315" group-title="ITALY",Canale 5
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=00f9f3c0783536b8ce4a30a01a52e082:e926f7d45af4f7d154c990eae6a2d937
 https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
  
-#EXTINF:-1 tvg-id="Italia 1.it" tvg-logo="https://iili.io/d93wOtS.png" ch-number="1316" group-title="ITALY",Italia 1
+#EXTINF:-1 tvg-id="Italia1.it" tvg-logo="https://iili.io/d93wOtS.png" ch-number="1316" group-title="ITALY",Italia 1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2182,22 +2182,22 @@ http://89.187.191.41/ATV-HD-TR/video.m3u8
 #EXTINF:-1 tvg-id="NOW.tr" tvg-logo="https://iili.io/JmoZO7t.png" ch-number="1413" group-title="TÜRKIYE",Now
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
  
-#EXTINF:-1 tvg-id="KANAL 7.tr" tvg-logo="https://iili.io/JmoZVLv.png" ch-number="1414" group-title="TÜRKIYE",Kanal 7
+#EXTINF:-1 tvg-id="Kanal7.tr" tvg-logo="https://iili.io/JmoZVLv.png" ch-number="1414" group-title="TÜRKIYE",Kanal 7
 https://live.kanal7.com/live/kanal7LiveDesktop/index.m3u8
  
-#EXTINF:-1 tvg-id="KANAL D.tr" tvg-logo="https://iili.io/JmoZN2I.png" ch-number="1415" group-title="TÜRKIYE",Kanal D
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-logo="https://iili.io/JmoZN2I.png" ch-number="1415" group-title="TÜRKIYE",Kanal D
 https://live.duhnet.tv/S2/HLS_LIVE/kanaldnp/playlist.m3u8
  
-#EXTINF:-1 tvg-id="SHOW TV.tr" tvg-logo="https://iili.io/JmoZkpn.png" ch-number="1416" group-title="TÜRKIYE",Show TV
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-logo="https://iili.io/JmoZkpn.png" ch-number="1416" group-title="TÜRKIYE",Show TV
 https://ciner-live.daioncdn.net/showtv/showtv_1080p.m3u8
  
-#EXTINF:-1 tvg-id="STAR TV.tr" tvg-logo="https://iili.io/JmoZekX.png" ch-number="1417" group-title="TÜRKIYE",Star TV
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-logo="https://iili.io/JmoZekX.png" ch-number="1417" group-title="TÜRKIYE",Star TV
 https://dogus-live.daioncdn.net/startv/startv_720p.m3u8
  
-#EXTINF:-1 tvg-id="TRT 1.tr" tvg-logo="https://iili.io/JmoZ8Is.png" ch-number="1418" group-title="TÜRKIYE",TRT 1
+#EXTINF:-1 tvg-id="TRT1.tr" tvg-logo="https://iili.io/JmoZ8Is.png" ch-number="1418" group-title="TÜRKIYE",TRT 1
 https://d1u68oyra9spme.cloudfront.net/master.m3u8
  
-#EXTINF:-1 tvg-id="TRT 2.tr" tvg-logo="https://iili.io/JmoZShG.png" ch-number="1419" group-title="TÜRKIYE",TRT 2
+#EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="https://iili.io/JmoZShG.png" ch-number="1419" group-title="TÜRKIYE",TRT 2
 http://167.114.115.233:8080/trt2fhd/index.m3u8
  
 #EXTINF:-1 tvg-id="TV4.tr" tvg-logo="https://iili.io/JmoZUQf.png" ch-number="1420" group-title="TÜRKIYE",TV 4
